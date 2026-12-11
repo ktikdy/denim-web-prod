@@ -14,11 +14,11 @@ export const leaders = [
       "Steffan Haithcox has more than three decades of experience covering customer success, sales, marketing, and strategy - almost entirely in healthcare and health tech. He has a proven track record of driving growth in a variety of companies from VC-backed startups to mid-size PE portfolio companies to large, public enterprises. Steffan is currently VP of Customer Engagement at Denim Health and was previously Chief Marketing Officer at PerfectServe. He has also held leadership roles at bswift, Lawson, and AeroScout. Steffan has a BA from Swarthmore College and an MBA from Harvard Business School.",
   },
   {
-    name: "Gokberk Yar",
-    title: "Principal Software Engineer",
-    image: "/images/team-member-3.jpg",
+    name: "David Chao",
+    title: "Chief Technology Officer",
+    image: "/images/david-chao.png",
     description:
-      "Gokberk Yar is a technology leader specializing in artificial intelligence, machine learning, and scalable healthcare solutions. As Principal Software Engineer at Denim, he oversees the development of AI-powered platforms that automate healthcare operations and integrate with electronic health record systems. Gokberk is responsible for developing its core technology, cloud infrastructure, and production systems while supporting healthcare deployments. Prior to Denim, he conducted machine learning research at Northeastern University and published academic work on AI and distributed learning. He holds a BS in Computer Science from Sabanci University, graduating first in his class, and an MS in Computer Science from Northeastern University."
+      "David is an accomplished technology executive with extensive experience developing and scaling innovative health tech companies. He previously served as Chief Technology Officer of Iodine Software, where he helped expand the company’s clinical documentation integrity platform, complete two acquisitions, and achieve unicorn status. Before Iodine, David was Chief Technology Officer of The Advisory Board Company and its Crimson healthcare technology business. Earlier in his career, he worked as a developer and development manager at Trilogy Software. David holds both a BS and PhD in Physics from the University of Texas at Austin."
   },
   {
     name: "Satya Gunnam",
